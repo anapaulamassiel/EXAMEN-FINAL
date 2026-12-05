@@ -1,0 +1,6 @@
+streamlit_option_menu 
+pandas
+matplotlib
+folium
+streamlit-folium
+openpyxl
